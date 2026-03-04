@@ -42,7 +42,7 @@ holi-rango-wali/
 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/holi-rango-wali.git
+git clone https://github.com/harshjaiswal848/holi-rango-wali.git
 ```
 
 2️⃣ Open the project folder
